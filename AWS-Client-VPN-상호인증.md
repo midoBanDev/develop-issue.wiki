@@ -1,5 +1,3 @@
-## AWS Client VPN 상호인증 3번 ~ 8번
-
 #### 3번. 다음 명령을 실행하면 EasyRSA 3 Shell이 열린다. 이후 단계는 특별한 설명을 생략한다. 그냥 실행해 주자.
 ```shell
 .\EasyRSA-Start.bat
