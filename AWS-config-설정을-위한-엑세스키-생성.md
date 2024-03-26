@@ -1,3 +1,8 @@
+# AWS 엑세스 키 생성
+> config 설정에 필요한 `엑세스 키`와 `비밀 엑셋스 키`를 AWS에서 생성해야 함.
+
+<br>
+
 ### 우선 AWS 사이트 접속 후 `console에 로그인`으로 접속한다. 
 
 ### 1. IAM 메뉴 이동  
@@ -35,6 +40,6 @@
 ![image](https://github.com/wglee-github/develop-issue/assets/102303114/1d61a281-7e03-47cf-8b11-8457eefef1d1)
 <br><br>
 
-### 8. 엑세스 키 및 비밀 엑세크 키가 발급된 걸 확인할 수 있다.  
+### 8. 엑세스 키 및 비밀 엑세스 키가 발급 된 걸 확인할 수 있다.  
 
 ![image](https://github.com/wglee-github/develop-issue/assets/102303114/d8ed9e55-f007-4aaf-8ea6-7cec27bb6607)
