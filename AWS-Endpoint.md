@@ -35,27 +35,14 @@
 
     - 상황에 따라 입력해야 하는 부분이 다를 것이다. 각자 상황에 맞는 정보를 입력하자.
     - 필요한 정보만 셋팅해야 하는 경우 : 기타 파라미터의 `DNS 서버 1 IP 주소`와 `VPC ID` 입력
-    - VPC ID를 선택하면 `대상 네트워크 대상`이 자동 연결된다.
 
 <br><br>
 
 4. **엔드포인트 생성 완료**
-   - 엔드포인트 생성 직후 상태는 `Pending-associate`이다. `Available`이 될 때까지 기다려 주자. (내 경우 약 40분 정도 소요 되었음)
-   - 이때는 아직 `대상 네트워크 대상`이 연결되기 전이다. 당황하지 말자.  
+   - 엔드포인트 생성 직후 상태는 `Pending-associate`이다.
   
         ![image](https://github.com/wglee-github/develop-issue/assets/102303114/701f3295-064d-4e12-a19d-b7b238dfea3f)
 
 <br><br>
 
-5. **상세 정보 확인**
-   - 대상 네트워크 연결
-  
-        ![image](https://github.com/wglee-github/develop-issue/assets/102303114/4b69a237-684c-4c09-8400-d3ad6c69d7e4)
-
-   - 보안 그룹
-
-        ![image](https://github.com/wglee-github/develop-issue/assets/102303114/55c332ff-4e0e-4221-866b-cf896202b370)
-
-   - 라우팅 테이블
-
-        ![image](https://github.com/wglee-github/develop-issue/assets/102303114/33d53b84-c5a2-4986-8795-6cd62f4787f6)
+#### 이제 `대상 네트워크 연결`과 `권한 부여 규칙`을 추가해 줘야 `Pending-associate` 상태가 `Available`로 바뀐다. 약 10분 정도 소요된다.
